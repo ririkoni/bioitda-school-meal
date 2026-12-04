@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>바이오잇다 학교 식단 프로젝트</title>
+<style>body{margin:0;background:#f6f7f9;color:#202a32;font:17px/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}main{max-width:900px;margin:auto;padding:48px 24px 70px}h1{font-size:34px;line-height:1.35;margin:12px 0 22px}h2{font-size:23px;margin:34px 0 12px}p{margin:12px 0}.tag{display:inline-block;background:#e6edf4;padding:4px 12px;border-radius:5px;font-size:14px}a{color:#174d79;text-underline-offset:3px}.files{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.files a{display:block;background:white;padding:16px 20px;border:1px solid #dae1e8;border-radius:6px}table{width:100%;border-collapse:collapse;background:white}th,td{padding:12px;text-align:left;border:1px solid #dce3e9;vertical-align:top}th{background:#edf1f5}.note{border-left:3px solid #8197ad;padding:4px 18px;background:white}footer{margin-top:42px;font-size:14px;color:#586570}@media(max-width:600px){main{padding:28px 18px}.files{grid-template-columns:1fr}h1{font-size:28px}}</style></head>
+<body><main><span class="tag">2026년 12월 4일 검토본</span><h1>학교 식단표의 알레르기 표시와 출처를 연결합니다</h1>
+<p>바이오잇다는 FATO와 GS1 어휘를 재사용하여 학교, 날짜별 메뉴, 알레르기 표시번호와 근거 문서를 연결했습니다. 대구진천초등학교의 2026년 11월 2일부터 6일까지 공개된 계획 식단을 대상으로 합니다.</p>
+<p class="note">이 자료는 문서에 기록된 표시를 조회하는 프로젝트입니다. 실제 제공 음식의 성분 검사나 개인별 섭취 안전성을 판정하지 않습니다. 표시가 없거나 조회되지 않는다는 이유만으로 해당 성분이 없다고 판단하지 않습니다.</p>
+<h2>자료 내려받기</h2><div class="files">
+<a href="assets/evaluation-review.pdf">평가리포트 검토본 PDF</a><a href="assets/project-files.zip">전체 프로젝트 자료 ZIP</a>
+<a href="assets/team_ext.ttl">확장 스키마 Turtle</a><a href="assets/school-meal.ttl">사례 데이터 Turtle</a>
+<a href="assets/complete-graph.ttl">스키마와 데이터를 합친 전체 그래프</a><a href="assets/shapes.ttl">SHACL 날짜 검사 규칙</a>
+<a href="assets/data-valid.ttl">정상 테스트 데이터</a><a href="assets/data-invalid.ttl">의도적 위반 테스트 데이터</a></div>
+<h2>무엇을 확인했나요</h2><table><thead><tr><th>항목</th><th>확인 내용</th></tr></thead><tbody>
+<tr><td>데이터</td><td>일별 식단 5건, 메뉴 항목 31건, 표시 기록 83건, 과민원 코드 항목 12개를 연결했습니다.</td></tr>
+<tr><td>CQ 조회</td><td>신규 질문 5개를 선택한 입력 조건에서 실행했습니다. 대두 표시 메뉴 18건과 날짜별 메뉴 총 31건 등을 확인했습니다.</td></tr>
+<tr><td>SHACL</td><td>날짜 누락 반례에서 위반 1건을 검출했습니다. 정상 사례와 프로젝트의 일별 기록 5개는 날짜 규칙을 통과했습니다.</td></tr>
+<tr><td>OOPS</td><td>주석과 concerns 정의를 보완했습니다. P08은 미검출로 바뀌었고 P04와 P11은 각각 1건입니다. 남은 경고의 처리 이유를 보고서에 기록했습니다.</td></tr>
+<tr><td>Wikidata</td><td>참고 링크 3개에서 한국어와 영어 이름을 조회하여 로컬 개체와 결합했습니다. 단일 SERVICE 질의로 실행한 것은 아닙니다.</td></tr></tbody></table>
+<h2>남은 검토 사항</h2><p>OntoClean의 일부 의존성 D 값은 아직 확정하지 않았습니다. 기존 버전 보존 후 수정 버전을 만드는 규약은 정했으나 버전 관리 관계는 아직 구현하지 않았습니다. 라이선스는 아직 선언하지 않았고 OOPS P41은 미해결입니다.</p>
+<h2>역할과 AI 사용</h2><p>연자함은 자료 조사와 요구사항 분석, 조송호는 보고서 작성과 제출 관리, 송파는 설계와 구현, 데이터 구축과 질의 검증을 맡은 것으로 팀 보고서에 기록되어 있습니다.</p><p>AI는 초안 작성, 코드와 질의 지원, 오류 분석 및 기록 정리에 사용했습니다. 웹 조회와 OOPS 실행은 팀원이 수행했고, AI가 수행한 로컬 검증은 별도로 명시했습니다. 상세 내역은 전체 자료의 README와 실행 기록에서 확인할 수 있습니다.</p>
+<p><a href="https://github.com/ririkoni/bioitda-school-meal">GitHub 저장소와 실행 증거 보기</a></p>
+<footer>이 주소는 영구적이지 않다. 원문 자료와 재사용 어휘의 권리 및 이용 조건은 각각 확인해야 합니다.</footer></main></body></html>

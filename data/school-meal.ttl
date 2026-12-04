@@ -1,0 +1,954 @@
+@prefix fato: <http://www.w3id.org/FATO/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sm: <https://example.org/bioitda/school-meal#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sm:JincheonMonthlyMenu202611 a owl:NamedIndividual,
+        sm:MonthlyMenuRecord ;
+    sm:forSchool sm:DaeguJincheonSchool ;
+    sm:hasDailyMenu sm:JincheonDailyMenu20261102,
+        sm:JincheonDailyMenu20261103,
+        sm:JincheonDailyMenu20261104,
+        sm:JincheonDailyMenu20261105,
+        sm:JincheonDailyMenu20261106 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 .
+
+sm:JincheonAllergenCode15 a owl:NamedIndividual,
+        sm:AllergenCodeEntry ;
+    sm:codeValue "15" ;
+    sm:denotesAllergen sm:ChickenAllergen ;
+    sm:inCodeScheme sm:JincheonAllergenCodeScheme202611 .
+
+sm:JincheonAllergenCode17 a owl:NamedIndividual,
+        sm:AllergenCodeEntry ;
+    sm:codeValue "17" ;
+    sm:denotesAllergen sm:SquidAllergen ;
+    sm:inCodeScheme sm:JincheonAllergenCodeScheme202611 .
+
+sm:JincheonDailyMenu20261102 a owl:NamedIndividual,
+        sm:DailyMenuRecord ;
+    rdfs:comment "원문 날짜 칸의 표제: 2– 11월 생일식단"@ko ;
+    sm:forSchool sm:DaeguJincheonSchool ;
+    sm:hasMenuItem sm:JincheonMenuItem20261102_01,
+        sm:JincheonMenuItem20261102_02,
+        sm:JincheonMenuItem20261102_03,
+        sm:JincheonMenuItem20261102_04,
+        sm:JincheonMenuItem20261102_05,
+        sm:JincheonMenuItem20261102_06,
+        sm:JincheonMenuItem20261102_07 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuDate "2026-11-02"^^xsd:date .
+
+sm:JincheonDailyMenu20261103 a owl:NamedIndividual,
+        sm:DailyMenuRecord ;
+    sm:forSchool sm:DaeguJincheonSchool ;
+    sm:hasMenuItem sm:JincheonMenuItem20261103_01,
+        sm:JincheonMenuItem20261103_02,
+        sm:JincheonMenuItem20261103_03,
+        sm:JincheonMenuItem20261103_04,
+        sm:JincheonMenuItem20261103_05,
+        sm:JincheonMenuItem20261103_06 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuDate "2026-11-03"^^xsd:date .
+
+sm:JincheonDailyMenu20261104 a owl:NamedIndividual,
+        sm:DailyMenuRecord ;
+    sm:forSchool sm:DaeguJincheonSchool ;
+    sm:hasMenuItem sm:JincheonMenuItem20261104_01,
+        sm:JincheonMenuItem20261104_02,
+        sm:JincheonMenuItem20261104_03,
+        sm:JincheonMenuItem20261104_04,
+        sm:JincheonMenuItem20261104_05,
+        sm:JincheonMenuItem20261104_06 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuDate "2026-11-04"^^xsd:date .
+
+sm:JincheonDailyMenu20261105 a owl:NamedIndividual,
+        sm:DailyMenuRecord ;
+    sm:forSchool sm:DaeguJincheonSchool ;
+    sm:hasMenuItem sm:JincheonMenuItem20261105_01,
+        sm:JincheonMenuItem20261105_02,
+        sm:JincheonMenuItem20261105_03,
+        sm:JincheonMenuItem20261105_04,
+        sm:JincheonMenuItem20261105_05,
+        sm:JincheonMenuItem20261105_06 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuDate "2026-11-05"^^xsd:date .
+
+sm:JincheonDailyMenu20261106 a owl:NamedIndividual,
+        sm:DailyMenuRecord ;
+    sm:forSchool sm:DaeguJincheonSchool ;
+    sm:hasMenuItem sm:JincheonMenuItem20261106_01,
+        sm:JincheonMenuItem20261106_02,
+        sm:JincheonMenuItem20261106_03,
+        sm:JincheonMenuItem20261106_04,
+        sm:JincheonMenuItem20261106_05,
+        sm:JincheonMenuItem20261106_06 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuDate "2026-11-06"^^xsd:date .
+
+sm:JincheonDeclaration20261102_02_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonDeclaration20261102_02_06 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:WheatAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode06 .
+
+sm:JincheonDeclaration20261102_02_09 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:ShrimpAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode09 .
+
+sm:JincheonDeclaration20261102_02_18 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:ShellfishAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode18 .
+
+sm:JincheonDeclaration20261102_03_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonDeclaration20261102_03_06 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:WheatAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode06 .
+
+sm:JincheonDeclaration20261102_03_13 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SulfiteAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode13 .
+
+sm:JincheonDeclaration20261102_03_17 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SquidAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode17 .
+
+sm:JincheonDeclaration20261102_04_01 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:EggAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode01 .
+
+sm:JincheonDeclaration20261102_04_02 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:MilkAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode02 .
+
+sm:JincheonDeclaration20261102_04_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonDeclaration20261102_04_06 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:WheatAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode06 .
+
+sm:JincheonDeclaration20261102_04_13 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SulfiteAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode13 .
+
+sm:JincheonDeclaration20261102_05_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonDeclaration20261102_05_06 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:WheatAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode06 .
+
+sm:JincheonDeclaration20261102_05_10 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:PorkAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode10 .
+
+sm:JincheonDeclaration20261102_05_12 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:TomatoAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode12 .
+
+sm:JincheonDeclaration20261102_05_13 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SulfiteAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode13 .
+
+sm:JincheonDeclaration20261102_05_16 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:BeefAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode16 .
+
+sm:JincheonDeclaration20261102_06_09 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:ShrimpAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode09 .
+
+sm:JincheonDeclaration20261103_02_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonDeclaration20261103_02_06 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:WheatAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode06 .
+
+sm:JincheonDeclaration20261103_02_09 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:ShrimpAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode09 .
+
+sm:JincheonDeclaration20261103_02_16 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:BeefAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode16 .
+
+sm:JincheonDeclaration20261103_03_13 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SulfiteAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode13 .
+
+sm:JincheonDeclaration20261103_04_01 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:EggAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode01 .
+
+sm:JincheonDeclaration20261103_04_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonDeclaration20261103_04_06 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:WheatAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode06 .
+
+sm:JincheonDeclaration20261103_04_13 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SulfiteAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode13 .
+
+sm:JincheonDeclaration20261103_04_16 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:BeefAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode16 .
+
+sm:JincheonDeclaration20261103_04_18 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:ShellfishAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode18 .
+
+sm:JincheonDeclaration20261103_05_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonDeclaration20261103_05_06 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:WheatAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode06 .
+
+sm:JincheonDeclaration20261103_05_12 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:TomatoAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode12 .
+
+sm:JincheonDeclaration20261103_05_13 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SulfiteAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode13 .
+
+sm:JincheonDeclaration20261103_06_01 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:EggAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode01 .
+
+sm:JincheonDeclaration20261103_06_02 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:MilkAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode02 .
+
+sm:JincheonDeclaration20261103_06_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonDeclaration20261103_06_06 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:WheatAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode06 .
+
+sm:JincheonDeclaration20261104_02_01 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:EggAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode01 .
+
+sm:JincheonDeclaration20261104_02_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonDeclaration20261104_02_06 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:WheatAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode06 .
+
+sm:JincheonDeclaration20261104_02_10 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:PorkAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode10 .
+
+sm:JincheonDeclaration20261104_02_13 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SulfiteAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode13 .
+
+sm:JincheonDeclaration20261104_02_16 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:BeefAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode16 .
+
+sm:JincheonDeclaration20261104_03_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonDeclaration20261104_03_06 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:WheatAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode06 .
+
+sm:JincheonDeclaration20261104_04_02 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:MilkAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode02 .
+
+sm:JincheonDeclaration20261104_04_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonDeclaration20261104_04_06 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:WheatAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode06 .
+
+sm:JincheonDeclaration20261104_04_10 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:PorkAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode10 .
+
+sm:JincheonDeclaration20261104_04_12 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:TomatoAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode12 .
+
+sm:JincheonDeclaration20261104_04_13 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SulfiteAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode13 .
+
+sm:JincheonDeclaration20261104_04_18 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:ShellfishAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode18 .
+
+sm:JincheonDeclaration20261104_05_09 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:ShrimpAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode09 .
+
+sm:JincheonDeclaration20261104_05_13 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SulfiteAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode13 .
+
+sm:JincheonDeclaration20261104_06_13 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SulfiteAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode13 .
+
+sm:JincheonDeclaration20261105_02_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonDeclaration20261105_02_06 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:WheatAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode06 .
+
+sm:JincheonDeclaration20261105_02_09 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:ShrimpAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode09 .
+
+sm:JincheonDeclaration20261105_03_01 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:EggAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode01 .
+
+sm:JincheonDeclaration20261105_03_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonDeclaration20261105_03_06 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:WheatAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode06 .
+
+sm:JincheonDeclaration20261105_04_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonDeclaration20261105_04_06 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:WheatAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode06 .
+
+sm:JincheonDeclaration20261105_05_01 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:EggAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode01 .
+
+sm:JincheonDeclaration20261105_05_02 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:MilkAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode02 .
+
+sm:JincheonDeclaration20261105_05_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonDeclaration20261105_05_06 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:WheatAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode06 .
+
+sm:JincheonDeclaration20261105_05_12 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:TomatoAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode12 .
+
+sm:JincheonDeclaration20261105_05_13 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SulfiteAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode13 .
+
+sm:JincheonDeclaration20261105_05_15 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:ChickenAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode15 .
+
+sm:JincheonDeclaration20261106_02_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonDeclaration20261106_02_06 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:WheatAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode06 .
+
+sm:JincheonDeclaration20261106_02_16 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:BeefAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode16 .
+
+sm:JincheonDeclaration20261106_03_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonDeclaration20261106_03_06 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:WheatAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode06 .
+
+sm:JincheonDeclaration20261106_03_13 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SulfiteAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode13 .
+
+sm:JincheonDeclaration20261106_04_01 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:EggAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode01 .
+
+sm:JincheonDeclaration20261106_04_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonDeclaration20261106_04_10 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:PorkAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode10 .
+
+sm:JincheonDeclaration20261106_04_13 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SulfiteAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode13 .
+
+sm:JincheonDeclaration20261106_05_09 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:ShrimpAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode09 .
+
+sm:JincheonMenuItem20261102_01 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "기장밥" .
+
+sm:JincheonMenuItem20261102_02 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261102_02_05,
+        sm:JincheonDeclaration20261102_02_06,
+        sm:JincheonDeclaration20261102_02_09,
+        sm:JincheonDeclaration20261102_02_18 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "대합미역국" .
+
+sm:JincheonMenuItem20261102_03 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261102_03_05,
+        sm:JincheonDeclaration20261102_03_06,
+        sm:JincheonDeclaration20261102_03_13,
+        sm:JincheonDeclaration20261102_03_17 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "더덕진미무침" .
+
+sm:JincheonMenuItem20261102_04 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261102_04_01,
+        sm:JincheonDeclaration20261102_04_02,
+        sm:JincheonDeclaration20261102_04_05,
+        sm:JincheonDeclaration20261102_04_06,
+        sm:JincheonDeclaration20261102_04_13 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "갈릭웨지감자" .
+
+sm:JincheonMenuItem20261102_05 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261102_05_05,
+        sm:JincheonDeclaration20261102_05_06,
+        sm:JincheonDeclaration20261102_05_10,
+        sm:JincheonDeclaration20261102_05_12,
+        sm:JincheonDeclaration20261102_05_13,
+        sm:JincheonDeclaration20261102_05_16 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "한입목살스테이크" .
+
+sm:JincheonMenuItem20261102_06 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261102_06_09 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "배추김치" .
+
+sm:JincheonMenuItem20261102_07 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "과일(샤인머스캣)" .
+
+sm:JincheonMenuItem20261103_01 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "발아현미밥" .
+
+sm:JincheonMenuItem20261103_02 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261103_02_05,
+        sm:JincheonDeclaration20261103_02_06,
+        sm:JincheonDeclaration20261103_02_09,
+        sm:JincheonDeclaration20261103_02_16 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "청국장찌개" .
+
+sm:JincheonMenuItem20261103_03 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261103_03_13 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "오이소박이" .
+
+sm:JincheonMenuItem20261103_04 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261103_04_01,
+        sm:JincheonDeclaration20261103_04_05,
+        sm:JincheonDeclaration20261103_04_06,
+        sm:JincheonDeclaration20261103_04_13,
+        sm:JincheonDeclaration20261103_04_16,
+        sm:JincheonDeclaration20261103_04_18 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "잡채" .
+
+sm:JincheonMenuItem20261103_05 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261103_05_05,
+        sm:JincheonDeclaration20261103_05_06,
+        sm:JincheonDeclaration20261103_05_12,
+        sm:JincheonDeclaration20261103_05_13 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "아귀강정" .
+
+sm:JincheonMenuItem20261103_06 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261103_06_01,
+        sm:JincheonDeclaration20261103_06_02,
+        sm:JincheonDeclaration20261103_06_05,
+        sm:JincheonDeclaration20261103_06_06 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "초코칩트위스트" .
+
+sm:JincheonMenuItem20261104_01 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "쌀밥(추가밥)" .
+
+sm:JincheonMenuItem20261104_02 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261104_02_01,
+        sm:JincheonDeclaration20261104_02_05,
+        sm:JincheonDeclaration20261104_02_06,
+        sm:JincheonDeclaration20261104_02_10,
+        sm:JincheonDeclaration20261104_02_13,
+        sm:JincheonDeclaration20261104_02_16 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "자장면" .
+
+sm:JincheonMenuItem20261104_03 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261104_03_05,
+        sm:JincheonDeclaration20261104_03_06 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "참나물무침" .
+
+sm:JincheonMenuItem20261104_04 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261104_04_02,
+        sm:JincheonDeclaration20261104_04_05,
+        sm:JincheonDeclaration20261104_04_06,
+        sm:JincheonDeclaration20261104_04_10,
+        sm:JincheonDeclaration20261104_04_12,
+        sm:JincheonDeclaration20261104_04_13,
+        sm:JincheonDeclaration20261104_04_18 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "부산식돼지후라이드" .
+
+sm:JincheonMenuItem20261104_05 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261104_05_09,
+        sm:JincheonDeclaration20261104_05_13 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "깍두기" .
+
+sm:JincheonMenuItem20261104_06 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261104_06_13 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "자몽허니블랙티" .
+
+sm:JincheonMenuItem20261105_01 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "보리밥" .
+
+sm:JincheonMenuItem20261105_02 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261105_02_05,
+        sm:JincheonDeclaration20261105_02_06,
+        sm:JincheonDeclaration20261105_02_09 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "다슬기국" .
+
+sm:JincheonMenuItem20261105_03 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261105_03_01,
+        sm:JincheonDeclaration20261105_03_05,
+        sm:JincheonDeclaration20261105_03_06 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "오징어김치전" .
+
+sm:JincheonMenuItem20261105_04 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261105_04_05,
+        sm:JincheonDeclaration20261105_04_06 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "콩나물오색채" .
+
+sm:JincheonMenuItem20261105_05 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261105_05_01,
+        sm:JincheonDeclaration20261105_05_02,
+        sm:JincheonDeclaration20261105_05_05,
+        sm:JincheonDeclaration20261105_05_06,
+        sm:JincheonDeclaration20261105_05_12,
+        sm:JincheonDeclaration20261105_05_13,
+        sm:JincheonDeclaration20261105_05_15 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "지코바숯불바베큐치킨" .
+
+sm:JincheonMenuItem20261105_06 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "과일(배)" .
+
+sm:JincheonMenuItem20261106_01 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "찰검정쌀밥" .
+
+sm:JincheonMenuItem20261106_02 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261106_02_05,
+        sm:JincheonDeclaration20261106_02_06,
+        sm:JincheonDeclaration20261106_02_16 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "쇠고기무탕국" .
+
+sm:JincheonMenuItem20261106_03 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261106_03_05,
+        sm:JincheonDeclaration20261106_03_06,
+        sm:JincheonDeclaration20261106_03_13 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "낙지우동사리" .
+
+sm:JincheonMenuItem20261106_04 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261106_04_01,
+        sm:JincheonDeclaration20261106_04_05,
+        sm:JincheonDeclaration20261106_04_10,
+        sm:JincheonDeclaration20261106_04_13 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "스크램블에그" .
+
+sm:JincheonMenuItem20261106_05 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasAllergenDeclaration sm:JincheonDeclaration20261106_05_09 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "배추김치" .
+
+sm:JincheonMenuItem20261106_06 a owl:NamedIndividual,
+        sm:MenuItemRecord ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:menuItemName "과일(귤)" .
+
+sm:ChickenAllergen a owl:NamedIndividual,
+        fato:Allergen ;
+    rdfs:label "닭고기"@ko .
+
+sm:SquidAllergen a owl:NamedIndividual,
+        fato:Allergen ;
+    rdfs:label "오징어"@ko .
+
+sm:JincheonAllergenCode18 a owl:NamedIndividual,
+        sm:AllergenCodeEntry ;
+    sm:codeValue "18" ;
+    sm:denotesAllergen sm:ShellfishAllergen ;
+    sm:inCodeScheme sm:JincheonAllergenCodeScheme202611 .
+
+sm:JincheonAllergenCode02 a owl:NamedIndividual,
+        sm:AllergenCodeEntry ;
+    sm:codeValue "2" ;
+    sm:denotesAllergen sm:MilkAllergen ;
+    sm:inCodeScheme sm:JincheonAllergenCodeScheme202611 .
+
+sm:JincheonAllergenCode10 a owl:NamedIndividual,
+        sm:AllergenCodeEntry ;
+    sm:codeValue "10" ;
+    sm:denotesAllergen sm:PorkAllergen ;
+    sm:inCodeScheme sm:JincheonAllergenCodeScheme202611 .
+
+sm:JincheonAllergenCode12 a owl:NamedIndividual,
+        sm:AllergenCodeEntry ;
+    sm:codeValue "12" ;
+    sm:denotesAllergen sm:TomatoAllergen ;
+    sm:inCodeScheme sm:JincheonAllergenCodeScheme202611 .
+
+sm:ShellfishAllergen a owl:NamedIndividual,
+        fato:Allergen ;
+    rdfs:label "조개류"@ko .
+
+sm:JincheonAllergenCode16 a owl:NamedIndividual,
+        sm:AllergenCodeEntry ;
+    sm:codeValue "16" ;
+    sm:denotesAllergen sm:BeefAllergen ;
+    sm:inCodeScheme sm:JincheonAllergenCodeScheme202611 .
+
+sm:MilkAllergen a owl:NamedIndividual,
+        fato:Allergen ;
+    rdfs:label "우유"@ko .
+
+sm:PorkAllergen a owl:NamedIndividual,
+        fato:Allergen ;
+    rdfs:label "돼지고기"@ko .
+
+sm:TomatoAllergen a owl:NamedIndividual,
+        fato:Allergen ;
+    rdfs:label "토마토"@ko .
+
+sm:BeefAllergen a owl:NamedIndividual,
+        fato:Allergen ;
+    rdfs:label "쇠고기"@ko .
+
+sm:DaeguJincheonSchool a owl:NamedIndividual,
+        sm:School ;
+    rdfs:label "대구진천초등학교"@ko ;
+    rdfs:seeAlso <http://www.wikidata.org/entity/Q12591389> .
+
+sm:JincheonAllergenCode09 a owl:NamedIndividual,
+        sm:AllergenCodeEntry ;
+    sm:codeValue "9" ;
+    sm:denotesAllergen sm:ShrimpAllergen ;
+    sm:inCodeScheme sm:JincheonAllergenCodeScheme202611 .
+
+sm:JincheonAllergenCode01 a owl:NamedIndividual,
+        sm:AllergenCodeEntry ;
+    sm:codeValue "1" ;
+    sm:denotesAllergen sm:EggAllergen ;
+    sm:inCodeScheme sm:JincheonAllergenCodeScheme202611 .
+
+sm:ShrimpAllergen a owl:NamedIndividual,
+        fato:Allergen ;
+    rdfs:label "새우"@ko .
+
+sm:EggAllergen a owl:NamedIndividual,
+        fato:Allergen ;
+    rdfs:label "난류"@ko .
+
+sm:JincheonAllergenCodeScheme202611 a owl:NamedIndividual,
+        sm:AllergenCodeScheme ;
+    rdfs:label "대구진천초등학교 2026년 11월 식단표의 알레르기 표시 코드 체계"@ko ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 .
+
+sm:JincheonAllergenCode13 a owl:NamedIndividual,
+        sm:AllergenCodeEntry ;
+    rdfs:comment "원문 코드 설명: 아황산염(권장)"@ko ;
+    sm:codeValue "13" ;
+    sm:denotesAllergen sm:SulfiteAllergen ;
+    sm:inCodeScheme sm:JincheonAllergenCodeScheme202611 .
+
+sm:SulfiteAllergen a owl:NamedIndividual,
+        fato:Allergen ;
+    rdfs:label "아황산염"@ko .
+
+sm:JincheonAllergenCode06 a owl:NamedIndividual,
+        sm:AllergenCodeEntry ;
+    sm:codeValue "6" ;
+    sm:denotesAllergen sm:WheatAllergen ;
+    sm:inCodeScheme sm:JincheonAllergenCodeScheme202611 .
+
+sm:JincheonAllergenCode05 a owl:NamedIndividual,
+        sm:AllergenCodeEntry ;
+    sm:codeValue "5" ;
+    sm:denotesAllergen sm:SoybeanAllergen ;
+    sm:inCodeScheme sm:JincheonAllergenCodeScheme202611 .
+
+sm:WheatAllergen a owl:NamedIndividual,
+        fato:Allergen ;
+    rdfs:label "밀"@ko ;
+    rdfs:seeAlso <http://www.wikidata.org/entity/Q4413030> .
+
+sm:SoybeanAllergen a owl:NamedIndividual,
+        fato:Allergen ;
+    rdfs:label "대두"@ko ;
+    rdfs:seeAlso <http://www.wikidata.org/entity/Q11006> .
+
+sm:JincheonMenuDocument202611 a owl:NamedIndividual,
+        sm:SchoolMenuDocument,
+        sm:SourceDocument ;
+    rdfs:comment "원문 안내: 식단은 물가변동 및 학교사정 등의 의해 변경 될 수 있습니다."@ko ;
+    sm:documentTitle "2026. 11월 식단표" ;
+    sm:sourceURL "https://jincheon.dge.es.kr/jincheone/na/ntt/selectNttInfo.do?mi=10089635&nttSn=41333796"^^xsd:anyURI .
+

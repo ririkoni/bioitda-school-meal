@@ -1,0 +1,19 @@
+@prefix sm: <https://example.org/bioitda/school-meal#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# 일별 식단 기록은 xsd:date 날짜 리터럴을 정확히 하나 가져야 한다.
+sm:DailyMenuShape
+    a sh:NodeShape ;
+    rdfs:label "일별 식단 날짜 검증"@ko ;
+    sh:targetClass sm:DailyMenuRecord ;
+    sh:property [
+        sh:path sm:menuDate ;
+        sh:name "식단 적용일"@ko ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:nodeKind sh:Literal ;
+        sh:datatype xsd:date ;
+        sh:message "일별 식단 기록에는 xsd:date 형식의 날짜 리터럴이 정확히 하나 있어야 합니다."@ko
+    ] .

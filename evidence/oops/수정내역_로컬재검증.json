@@ -1,0 +1,58 @@
+{
+  "source": "/Users/ririkoni/Downloads/bioitda-week11-export/bioitda_wikidata_work.rdf",
+  "source_sha256": "9d6a66c186c1d723fd2757f51baeb7f3012aa0f8319fd186728be4042c8915c1",
+  "triples_before": 907,
+  "triples_after": 917,
+  "added": 10,
+  "removed": 0,
+  "CQ1_daily_counts": [
+    7,
+    6,
+    6,
+    6,
+    6
+  ],
+  "CQ2": [
+    [
+      "5",
+      "대두"
+    ],
+    [
+      "6",
+      "밀"
+    ],
+    [
+      "9",
+      "새우"
+    ],
+    [
+      "18",
+      "조개류"
+    ]
+  ],
+  "CQ3_count": 18,
+  "CQ4_daily_counts": [
+    11,
+    9,
+    10,
+    8,
+    7
+  ],
+  "CQ5_count": 1,
+  "date_shape_conforms": true,
+  "date_target_count": 5,
+  "OOPS_rescan_status": "documented by user full overview and detail screenshots",
+  "license_status": "unresolved",
+  "OOPS_rescan_observed": {
+    "P04": 1,
+    "P08": 0,
+    "P11": 1,
+    "P13": 9,
+    "P41": "unresolved"
+  },
+  "OOPS_suggestions_review": {
+    "evidence": "10_추가안내_Important등급_배지설명.png",
+    "highest_severity": "Important",
+    "content": "badge and HTML embed instructions; no new defect list shown"
+  }
+}

@@ -1,0 +1,25 @@
+PREFIX sm: <https://example.org/bioitda/school-meal#>
+PREFIX fato: <http://www.w3id.org/FATO/>
+
+SELECT DISTINCT ?date ?item ?name
+WHERE {
+    ?daily a sm:DailyMenuRecord ;
+           sm:menuDate ?date ;
+           sm:forSchool sm:DaeguJincheonSchool ;
+           sm:hasMenuItem ?item .
+
+    ?item sm:menuItemName ?rawName ;
+          sm:hasAllergenDeclaration ?declaration .
+
+    ?declaration a sm:SchoolMenuAllergenDeclaration ;
+                 fato:concerns ?targetAllergen ;
+                 sm:usesAllergenCode ?entry .
+
+    ?entry sm:inCodeScheme sm:JincheonAllergenCodeScheme202611 ;
+           sm:denotesAllergen ?targetAllergen .
+
+    FILTER (?date >= ?startDate && ?date <= ?endDate)
+
+    BIND(STR(?rawName) AS ?name)
+}
+ORDER BY ?date ?item
