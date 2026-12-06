@@ -1,6 +1,0 @@
-@prefix sm: <https://example.org/bioitda/school-meal#> .
-
-# 정상 사례에서 menuDate만 제거한 의도적 위반 데이터이다.
-# 원본 본체 파일을 수정하지 않았다.
-sm:JincheonDailyMenu20261102
-    a sm:DailyMenuRecord .
