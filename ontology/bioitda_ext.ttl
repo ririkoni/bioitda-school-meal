@@ -1,3 +1,4 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix fato: <http://www.w3id.org/FATO/> .
 @prefix gs1: <https://gs1.org/voc/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -11,7 +12,12 @@ fato:concerns a owl:ObjectProperty ;
     rdfs:domain fato:AllergenDeclaration ;
     rdfs:range fato:Allergen .
 
-<https://example.org/bioitda/school-meal> a owl:Ontology .
+<https://example.org/bioitda/school-meal> a owl:Ontology ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:rights "CC BY 4.0는 바이오잇다 팀이 허락할 권한을 가진 자체 기여분에만 적용한다. 재사용 어휘, 학교 원문, 외부 자료는 원래 권리와 이용 조건을 따르며 이 선언으로 재허락하지 않는다. 단순 사실에 새로운 독점 권리를 주장하지 않는다."@ko ;
+    dcterms:creator "바이오잇다"@ko ;
+    dcterms:source <https://github.com/gmparg/FATO> ;
+    rdfs:seeAlso <https://ririkoni.github.io/bioitda-school-meal/report/LICENSING.txt> .
 
 sm:JincheonMonthlyMenu202611 a owl:NamedIndividual,
         sm:MonthlyMenuRecord ;

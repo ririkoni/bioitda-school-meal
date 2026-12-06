@@ -1,0 +1,37 @@
+이용 조건과 제3자 자료 출처
+확인일: 2026-12-06
+
+1. 팀 자체 기여분
+사용자는 2026-12-06 팀이 허락할 권한이 있는 자체 저작 부분을 CC BY 4.0로 제공하는 데 동의하였다. 자체 확장 설계와 주석, SHACL 규칙, 보고서 및 웹페이지의 자체 작성 부분에 한정한다. 파일 안에 함께 있는 외부 자료까지 일괄 재허락하지 않는다. 직접 작성한 질의 부분과 재현·인용한 원래 CQ를 구분한다. 사실 자체에 새로운 독점 권리를 주장하지 않는다.
+권장 표시: 바이오잇다, 학교 식단 알레르기 표시와 출처 연결 프로젝트, 2026, https://github.com/ririkoni/bioitda-school-meal, CC BY 4.0. 변경했으면 변경 사실을 표시한다.
+표준 이용 허락: https://creativecommons.org/licenses/by/4.0/
+원문 라이선스 본문: 저장소 루트 LICENSE.
+
+2. FATO
+작성자: George Baryannis, Lili Jia, Emmanuel Papadakis.
+출처: https://github.com/gmparg/FATO 및 https://gmparg.github.io/FATO/
+현재 공식 저장소 LICENSE와 공개 안내는 CC BY 4.0를 표시한다.
+https://github.com/gmparg/FATO/blob/main/LICENSE
+단, 로컬 FATO-merged.owl은 메타데이터에 https://creativecommons.org/licenses/by/3.0 를 포함한다. 병합본에는 여러 기반 어휘의 메타데이터가 함께 있어 현재 공식판과 동일한 버전·권리 상태라고 단정하지 않는다. 해당 차이를 숨기거나 원본 표시를 덮어쓰지 않는다. 과거 CQ 재현 자료는 당시 사용한 로컬 파일 범위를 따른다.
+프로젝트는 FATO의 Allergen, AllergenDeclaration, concerns를 참고·재사용하였다. concerns의 domain/range를 로컬 기반 파일과 맞추고 팀의 한국어 사용 범위 주석을 보완하였다. 이는 FATO 전체 원문을 팀이 작성했다거나 공식 정의를 변경했다는 뜻이 아니다.
+
+3. GS1 Web Vocabulary 및 다른 GS1 자료
+Organization의 참조 출처: https://ref.gs1.org/voc/Organization
+Web Vocabulary 이용 조건: Apache License 2.0. https://github.com/gs1/WebVoc
+공식 안내 예: https://ref.gs1.org/voc/serviceInfo (Licence information)
+관련 GS1의 저작권·상표 및 특허 관련 고지는 원래 조건을 따른다.
+FATO 안내가 별도 GPC/EPCIS 자료에 표시하는 RAND 조건을 Web Vocabulary의 Apache 2.0와 같은 것으로 취급하지 않는다. 이 패키지는 전체 GPC/EPCIS/FATO 기반 파일을 다시 배포하지 않는다.
+
+4. 학교 원문 및 구조화 기록
+원문: 대구진천초등학교, 2026년 11월 영양소식·식단 안내, 2026-10-29 게시.
+https://jincheon.dge.es.kr/jincheone/na/ntt/selectNttInfo.do?mi=10089635&nttSn=41333796
+적용 범위는 11월 2일부터 6일까지의 공개 계획 식단이다. 출처 문서의 원본 PDF는 공개 패키지에 포함하지 않는다. 이 게시글에서 별도의 CC BY 허락을 확인하지 못했으므로 원문과 그 표현물을 팀의 CC BY로 재허락하지 않는다. 사이트의 저작권보호정책과 원권리자의 조건을 따른다. 팀의 구조화·선택·주석에 대한 권리와 원문·단순 사실을 구분한다. 학교가 이 프로젝트를 보증하거나 승인했다고 주장하지 않는다.
+
+5. Wikidata와 화면 자료
+조회한 구조화 데이터는 Wikidata의 CC0 정책을 따른다.
+https://www.wikidata.org/wiki/Wikidata:Licensing
+Wikidata의 프로젝트 설명 문서 등 다른 이름공간의 텍스트와 구조화 데이터를 혼동하지 않는다.
+OOPS·수업 도구 화면은 실행 증거이다. 화면 안의 제3자 UI, 로고, 인용 문구 및 외부 CQ에 대한 권리를 팀의 CC BY로 바꾸지 않는다. 기록된 실행 결과와 팀이 작성한 해석을 구분한다.
+
+6. OOPS P41 처리와 검증 범위
+이전 OOPS 화면의 P41은 당시 실제 결과이므로 보존한다. 2026-12-06 사용자 동의 후 본체에 dcterms:license와 적용 범위·출처 메타데이터를 추가하였다. 표준 라이선스와 적용 범위 문서를 제공하였다. 보완 후 OOPS 웹 재검사는 아직 수행하지 않았으므로 P41 미검출이나 재검사 통과라고 기록하지 않는다.
