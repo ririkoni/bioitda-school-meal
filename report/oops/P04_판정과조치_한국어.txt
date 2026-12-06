@@ -1,0 +1,13 @@
+P04 검토 기록
+검사일: 2026-12-04
+근거 화면: 05_P04_외부상위클래스2건.png
+검사 파일: bioitda_wikidata_work.rdf
+
+대상: fato:AllergenDeclaration, gs1:Organization.
+실제 RDF에서 확인한 연결:
+https://example.org/bioitda/school-meal#SchoolMenuAllergenDeclaration http://www.w3.org/2000/01/rdf-schema#subClassOf http://www.w3id.org/FATO/AllergenDeclaration
+https://example.org/bioitda/school-meal#School http://www.w3.org/2000/01/rdf-schema#subClassOf https://gs1.org/voc/Organization
+
+판정: 두 클래스를 완전히 고립된 요소로 보는 해석은 수용하지 않는다. SchoolMenuAllergenDeclaration은 fato:AllergenDeclaration의 하위 클래스이며 School은 gs1:Organization의 하위 클래스이다. 따라서 두 클래스는 실제 클래스 계층을 통해 팀 모듈과 연결되어 있다.
+조치: 외부 상위 클래스와 기존 subClassOf 관계를 유지한다. P04 경고를 없애기 위한 임의의 부모 클래스나 의미 없는 객체 속성을 추가하지 않는다. 어휘 재사용 설명과 P08 주석을 보완하여 역할을 명확히 한다.
+한계: 이 검토는 두 클래스에 연결이 존재함을 확인한 것이다. OOPS! 내부 판정 알고리즘의 원인이나 다른 구조 품질까지 확인한 것은 아니다.
