@@ -1,8 +1,0 @@
-@prefix sm: <https://example.org/bioitda/school-meal#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-
-# 기존 실습에서 사용한 개체의 날짜 속성만 포함하는 정상 검증용 데이터이다.
-# 전체 학교 식단 KG가 아니라 하나의 규칙을 검증하는 최소 사례이다.
-sm:JincheonDailyMenu20261102
-    a sm:DailyMenuRecord ;
-    sm:menuDate "2026-11-02"^^xsd:date .
