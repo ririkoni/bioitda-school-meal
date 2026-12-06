@@ -1,0 +1,11 @@
+# 로컬 KG의 세 개체에서 언어별 라벨과 실제 Wikidata IRI를 조회한다.
+PREFIX sm: <https://example.org/bioitda/school-meal#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?local ?wd ?ko ?en WHERE {
+  VALUES ?local { sm:DaeguJincheonSchool sm:SoybeanAllergen sm:WheatAllergen }
+  ?local rdfs:seeAlso ?wd .
+  FILTER(isIRI(?wd) && STRSTARTS(STR(?wd), "http://www.wikidata.org/entity/"))
+  OPTIONAL { ?local rdfs:label ?ko . FILTER(LANG(?ko) = "ko") }
+  OPTIONAL { ?local rdfs:label ?en . FILTER(LANG(?en) = "en") }
+}
+ORDER BY ?local
