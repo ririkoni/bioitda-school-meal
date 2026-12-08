@@ -1,0 +1,13 @@
+P41 추가 조사 (2026-12-08)
+
+본체의 dcterms:license 속성과 CC BY 4.0 IRI는 실제 존재한다. DCMI는 이 속성 및 URI로 라이선스 문서를 식별하는 사용을 설명한다.
+
+공식 공개 OOPS P41.java의 직접 입력 분기는 Licensius 서비스의 응답이 unknown으로 시작할 때 P41을 추가한다. 공개 저장소 버전과 온라인 배포 버전이 같다는 사실까지 확인한 것은 아니다.
+
+AI가 임시 사본으로 공식 웹 폼에 4가지 대조 입력을 보냈다: 원래 HTTPS IRI, 라이선스 IRI만 HTTP로 변경, 기존 선언에 cc:license 추가, 라이선스를 문자값으로 변경. 네 경우 모두 정상 평가 응답을 받았고 P41이 계속 나타났다. 임시 사본은 최종 KG를 바꾸지 않았으며 정식 제출 본체의 버전으로 취급하지 않는다.
+
+따라서 AnnotationProperty 추가 또는 URL 표기 변경만으로 경고가 해결된다고 주장하지 않는다. 선언의 부재라는 해석에는 실제 트리플을 반증으로 제시할 수 있지만, 외부 인식 서비스의 정확한 원인과 온라인 구현은 확정할 수 없다. 검출 사실은 보존하고 해결 완료 또는 확정된 오탐으로 표시하지 않는다.
+
+출처:
+https://www.dublincore.org/specifications/dublin-core/dcmi-terms/terms/license/
+https://github.com/oeg-upm/OOPS/blob/master/src/main/java/es/upm/fi/oeg/oops/checkers/P41.java

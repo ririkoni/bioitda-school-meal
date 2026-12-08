@@ -1,0 +1,17 @@
+# 실제 KG 개체 2개를 복사하고 표시 선언의 fato:concerns만 SoybeanAllergen에서 WheatAllergen으로 바꾸었다. 코드 경로는 SoybeanAllergen을 유지한다. 실제 KG는 변경하지 않았다. sh:equals는 양쪽 차집합 값마다 결과를 만들므로 대상 1개에서 위반 2건이 발생한다.
+@prefix fato: <http://www.w3id.org/FATO/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix sm: <https://example.org/bioitda/school-meal#> .
+
+sm:JincheonDeclaration20261102_02_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:WheatAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonAllergenCode05 a owl:NamedIndividual,
+        sm:AllergenCodeEntry ;
+    sm:codeValue "5" ;
+    sm:denotesAllergen sm:SoybeanAllergen ;
+    sm:inCodeScheme sm:JincheonAllergenCodeScheme202611 .
+

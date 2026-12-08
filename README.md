@@ -4,7 +4,7 @@
 
 **인스턴스는 온톨로지 파일에 포함되어 있습니다.** `ontology/bioitda_ext.ttl`이 스키마와 사례 데이터를 함께 담는 유일한 전체 KG 파일입니다. data 폴더와 별도의 중복 본체 사본은 두지 않았습니다.
 
-현재는 검토본입니다. OntoClean D는 역사적 기록 해석으로 판정하였으며 팀 자체 기여분의 라이선스는 CC BY 4.0입니다. 버전 관리 속성은 아직 구현하지 않았습니다. 실제 음식의 성분 검사, 교차접촉 또는 개인별 섭취 안전성을 판정하지 않습니다. 미표시를 성분 부재로 해석하지 않습니다.
+최종 제출용 자료입니다. OntoClean D는 역사적 기록 해석으로 판정하였으며 팀 자체 기여분의 라이선스는 CC BY 4.0입니다. 버전 관리 속성은 아직 구현하지 않았습니다. 실제 음식의 성분 검사, 교차접촉 또는 개인별 섭취 안전성을 판정하지 않습니다. 미표시를 성분 부재로 해석하지 않습니다.
 
 ## 폴더 구성
 
@@ -13,13 +13,16 @@ README.md
 index.html                       Pages 진입 페이지
 docs/index.html                  공개 안내 페이지
 ontology/bioitda_ext.ttl          확장 모듈과 KG 인스턴스
-shapes/bioitda_shapes.ttl         날짜 Shape
+shapes/bioitda_shapes.ttl         날짜 및 과민원 경로 일치 Shape
+shapes/bioitda_dctap.csv          날짜 규칙의 DCTAP 표
+shapes/test/bioitda_ped_valid.ttl  PED 정상 사례
+shapes/test/bioitda_ped_violations.ttl PED 의도적 불일치 사례
 shapes/test/bioitda_valid.ttl     정상 최소 사례
 shapes/test/bioitda_violations.ttl 의도적 날짜 누락 사례
 report/                          평가리포트, 질의, 캡처 및 상세 실행 기록
 ```
 
-시험 데이터는 ontology의 실제 KG와 합치지 않습니다. 위반 파일의 주석에 menuDate를 제거했음을 적었습니다. 선택 항목인 DCTAP CSV는 원본 표 파일이 없으므로 포함하지 않았으며 Shape 파일과 기존 표 설정 기록을 제공합니다.
+시험 데이터는 ontology의 실제 KG와 합치지 않습니다. 위반 파일의 주석에 menuDate를 제거했음을 적었습니다. 선택 항목인 DCTAP CSV도 포함했습니다. 기존 날짜 Shape에서 12월 8일 재구성한 표이며 과거 원본 CSV라고 표시하지 않았습니다. 복합 경로 PED는 DCTAP 핵심 열로 표현되지 않아 SHACL에 직접 작성했습니다. shapes/bioitda_dctap_설명.txt에 매핑을 설명했습니다. data/는 수업 안내에 따라 별도 인스턴스 파일이 있는 경우에만 구성하며 본 제출은 합본 방식입니다.
 
 ## 데이터와 CQ
 
@@ -66,10 +69,24 @@ https://jincheon.dge.es.kr/jincheone/na/ntt/selectNttInfo.do?mi=10089635&nttSn=4
 
 Pages 주소: https://ririkoni.github.io/bioitda-school-meal/
 
-이 패키지는 Pages를 main 브랜치의 /(root)에서 발행하도록 구성했습니다. 루트의 index.html이 docs/index.html로 연결하므로 자료를 복제하지 않고 같은 사이트에서 내려받을 수 있습니다. 주소가 실제로 로그인 없이 열리는지는 배포 후 확인해야 합니다.
+이 패키지는 Pages를 main 브랜치의 /(root)에서 발행하도록 구성했습니다. 루트의 index.html이 docs/index.html로 연결하므로 자료를 복제하지 않고 같은 사이트에서 내려받을 수 있습니다. 12월 8일 로그인하지 않은 브라우저에서 Pages와 Drive 폴더 접근을 확인했습니다. 정식 iCampus 제출 완료는 별도 확인 대상입니다.
 
 **이 주소는 영구적이지 않다.**
 
 2026-12-06 갱신: 사용자 동의로 자체 기여분의 CC BY 4.0를 명시하고 메타데이터 5개 트리플을 추가했습니다. KG 사실과 클래스 계층은 변경하지 않았습니다. AI가 변경 범위와 날짜 SHACL을 로컬에서 확인했습니다.
 
 2026-12-08 갱신: 라이선스 보완 후 OOPS 웹 재검사와 화면 2장을 반영했습니다. 입력 RDF/XML은 주석 속성 선언 4개를 추가한 926개 트리플이며 제출 Turtle KG는 922개 트리플입니다. P04 1건, P11 1건, P13 9건, P41 계속 검출로 기록하며 해결 완료나 오탐 확정으로 표시하지 않습니다.
+
+## 12월 8일 최종 보완과 제출 링크
+
+수업 W14-2의 36:00-37:57 안내에 따라 스키마와 인스턴스를 하나의 ontology/bioitda_ext.ttl로 유지합니다. data/에 복사하지 않습니다. 39:01-40:11 안내에 따라 로컬 질의와 Wikidata 질의 원문을 각각 제출하며 단일 SERVICE 실행으로 주장하지 않습니다. [수업 안내 반영](report/수업안내_반영사항.txt)을 참고하십시오.
+
+현재 SHACL은 날짜와 PED의 2개 Shape입니다. 최신 pySHACL 실행에서 전체 KG는 일별 기록 5개와 표시 선언 83개, 총 88개 대상에서 위반 0건입니다. 날짜 반례는 대상 1개에서 위반 1건, PED 반례는 대상 1개에서 Equals 위반 2건입니다. PED 반례 1사례의 양쪽 차집합을 각각 보고한 결과이며 잘못된 기록이 2개라는 의미는 아닙니다. [최신 검증 요약](report/validation-results/summary.json), [PED 조회](report/KR-PED-check.rq), [DCTAP](shapes/bioitda_dctap.csv)를 제공합니다. 이전 날짜 실습 캡처와 새 로컬 검증 결과를 구분했습니다.
+
+42:33 수업 안내에 따른 iCampus URL 제출 우선 링크는 팀 Drive 폴더입니다:
+https://drive.google.com/drive/folders/1-4neKMJ1orhsXA9rbjP03b0_WmVubqs2
+
+공개 Pages 링크:
+https://ririkoni.github.io/bioitda-school-meal/
+
+[iCampus 제출 안내](report/iCampus_제출안내.txt)를 함께 제공합니다. 저장소와 Drive 업로드가 iCampus 제출 완료를 뜻하지는 않습니다.

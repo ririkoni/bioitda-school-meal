@@ -1,0 +1,39 @@
+@prefix fato: <http://www.w3id.org/FATO/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix sm: <https://example.org/bioitda/school-meal#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] a sh:ValidationReport ;
+    sh:conforms false ;
+    sh:result [ a sh:ValidationResult ;
+            sh:focusNode sm:JincheonDeclaration20261102_02_05 ;
+            sh:resultMessage "코드가 가리키는 과민원과 표시 선언의 직접 과민원은 같아야 합니다."@ko ;
+            sh:resultPath _:ndc4ab4c43d974211b7f404afa6ffcc04b3 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:EqualsConstraintComponent ;
+            sh:sourceShape _:ndc4ab4c43d974211b7f404afa6ffcc04b2 ;
+            sh:value sm:SoybeanAllergen ],
+        [ a sh:ValidationResult ;
+            sh:focusNode sm:JincheonDeclaration20261102_02_05 ;
+            sh:resultMessage "코드가 가리키는 과민원과 표시 선언의 직접 과민원은 같아야 합니다."@ko ;
+            sh:resultPath _:ndc4ab4c43d974211b7f404afa6ffcc04b3 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:EqualsConstraintComponent ;
+            sh:sourceShape _:ndc4ab4c43d974211b7f404afa6ffcc04b2 ;
+            sh:value sm:WheatAllergen ] .
+
+_:N7efc39ecf10141baa30a0f14478a60df rdf:first sm:denotesAllergen ;
+    rdf:rest () .
+
+_:Nd2b88b673c5843eba1a8a91ecceb9913 rdf:first sm:usesAllergenCode ;
+    rdf:rest ( sm:denotesAllergen ) .
+
+_:ndc4ab4c43d974211b7f404afa6ffcc04b2 sh:equals fato:concerns ;
+    sh:message "코드가 가리키는 과민원과 표시 선언의 직접 과민원은 같아야 합니다."@ko ;
+    sh:name "표시 코드 경로와 직접 과민원"@ko ;
+    sh:path _:Nd2b88b673c5843eba1a8a91ecceb9913 .
+
+_:ndc4ab4c43d974211b7f404afa6ffcc04b3 rdf:first sm:usesAllergenCode ;
+    rdf:rest _:N7efc39ecf10141baa30a0f14478a60df .
+

@@ -1,0 +1,9 @@
+Validation Report
+Conforms: False
+Results (1):
+Constraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Violation
+	Source Shape: [ sh:datatype xsd:date ; sh:maxCount Literal("1", datatype=xsd:integer) ; sh:message Literal("일별 식단 기록에는 xsd:date 형식의 날짜 리터럴이 정확히 하나 있어야 합니다.", lang=ko) ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("식단 적용일", lang=ko) ; sh:nodeKind sh:Literal ; sh:path sm:menuDate ]
+	Focus Node: sm:JincheonDailyMenu20261102
+	Result Path: sm:menuDate
+	Message: 일별 식단 기록에는 xsd:date 형식의 날짜 리터럴이 정확히 하나 있어야 합니다.

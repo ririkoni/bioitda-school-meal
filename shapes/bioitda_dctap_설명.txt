@@ -1,0 +1,16 @@
+DCTAP 및 SHACL 매핑 설명
+작성일: 2026-12-08
+
+bioitda_dctap.csv는 기존 날짜 Shape의 실제 제약에서 재구성한 표이다. 과거 수업 도구에서 저장한 원본 CSV라고 주장하지 않는다.
+shapeID: https://example.org/bioitda/school-meal#DailyMenuShape
+이 프로파일의 targetClass: https://example.org/bioitda/school-meal#DailyMenuRecord
+propertyID: https://example.org/bioitda/school-meal#menuDate
+mandatory TRUE = sh:minCount 1
+repeatable FALSE = sh:maxCount 1
+valueNodeType literal = sh:nodeKind sh:Literal
+valueDataType xsd:date = sh:datatype xsd:date
+모든 식별자는 전체 IRI로 표기하여 접두어 표가 없어도 읽을 수 있다. targetClass는 DCTAP 핵심 열에 없으므로 이 설명에 별도로 매핑하였다. Shape의 한국어 message와 SHACL 이름은 TTL에서 관리한다.
+
+추가 PED Shape의 복합 경로와 sh:equals는 DCTAP 핵심 열로 직접 표현하지 않는다. 수업 14주차 자료 2쪽도 이를 구분한다. 따라서 PED는 bioitda_shapes.ttl에 직접 작성하였다.
+
+참조: https://www.dublincore.org/specifications/dctap/primer/

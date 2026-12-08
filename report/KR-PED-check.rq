@@ -1,0 +1,12 @@
+PREFIX sm: <https://example.org/bioitda/school-meal#>
+PREFIX fato: <http://www.w3id.org/FATO/>
+# 서로 다른 값을 반환하는 표시 선언만 조회한다. 정상 전체 KG 결과는 0행이다.
+SELECT DISTINCT ?declaration WHERE {
+  ?declaration a sm:SchoolMenuAllergenDeclaration .
+  { ?declaration fato:concerns ?a .
+    FILTER NOT EXISTS { ?declaration sm:usesAllergenCode/sm:denotesAllergen ?a } }
+  UNION
+  { ?declaration sm:usesAllergenCode/sm:denotesAllergen ?a .
+    FILTER NOT EXISTS { ?declaration fato:concerns ?a } }
+}
+ORDER BY ?declaration

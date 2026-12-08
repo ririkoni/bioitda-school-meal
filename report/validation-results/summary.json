@@ -1,23 +1,45 @@
 {
-  "verification_date": "2026-12-04",
+  "verification_date": "2026-12-08",
   "validator": "pySHACL",
   "version": "0.40.2",
   "inference": "none",
+  "shape_count": 2,
   "cases": [
     {
-      "case": "valid",
-      "input_file": "/Users/ririkoni/Desktop/시멘텍웹시스템구축론연구/期末/shapes/data-valid.ttl",
-      "input_sha256": "456939a1ac6e2a0354111b8bc92711f058a452c0397d281b8581d5740b291611",
+      "case": "project",
+      "input_file": "ontology/bioitda_ext.ttl",
+      "input_sha256": "e27bf9c62519dc324c91acc30b8c3cf851544220d524231a157652eec712f9ea",
       "conforms": true,
+      "target_count_by_class": {
+        "https://example.org/bioitda/school-meal#DailyMenuRecord": 5,
+        "https://example.org/bioitda/school-meal#SchoolMenuAllergenDeclaration": 83
+      },
+      "target_count": 88,
+      "result_count": 0,
+      "constraint_components": []
+    },
+    {
+      "case": "valid",
+      "input_file": "shapes/test/bioitda_valid.ttl",
+      "input_sha256": "77f22e5152f3fecefba0f6a119f4fc1d1daae1cb2fd0b01bc7f254703fd194e3",
+      "conforms": true,
+      "target_count_by_class": {
+        "https://example.org/bioitda/school-meal#DailyMenuRecord": 1,
+        "https://example.org/bioitda/school-meal#SchoolMenuAllergenDeclaration": 0
+      },
       "target_count": 1,
       "result_count": 0,
       "constraint_components": []
     },
     {
       "case": "invalid",
-      "input_file": "/Users/ririkoni/Desktop/시멘텍웹시스템구축론연구/期末/shapes/data-invalid.ttl",
-      "input_sha256": "f740a2a8093bd098fbb11f4329db0f02a8d490e440c0ef7c34693a59d80f7106",
+      "input_file": "shapes/test/bioitda_violations.ttl",
+      "input_sha256": "959cc25f3b098973c32cab4e2df8eb900a782b05b4f2969d67d25ecdbd7c4962",
       "conforms": false,
+      "target_count_by_class": {
+        "https://example.org/bioitda/school-meal#DailyMenuRecord": 1,
+        "https://example.org/bioitda/school-meal#SchoolMenuAllergenDeclaration": 0
+      },
       "target_count": 1,
       "result_count": 1,
       "constraint_components": [
@@ -25,13 +47,32 @@
       ]
     },
     {
-      "case": "project",
-      "input_file": "/Users/ririkoni/Downloads/bioitda-week11-export/bioitda_wikidata_work.rdf",
-      "input_sha256": "9d6a66c186c1d723fd2757f51baeb7f3012aa0f8319fd186728be4042c8915c1",
+      "case": "ped-valid",
+      "input_file": "shapes/test/bioitda_ped_valid.ttl",
+      "input_sha256": "40e82ceeb8f9ebcc0d4bb9a61cb2599038edc470eb53ec03c6de351966610956",
       "conforms": true,
-      "target_count": 5,
+      "target_count_by_class": {
+        "https://example.org/bioitda/school-meal#DailyMenuRecord": 0,
+        "https://example.org/bioitda/school-meal#SchoolMenuAllergenDeclaration": 1
+      },
+      "target_count": 1,
       "result_count": 0,
       "constraint_components": []
+    },
+    {
+      "case": "ped-invalid",
+      "input_file": "shapes/test/bioitda_ped_violations.ttl",
+      "input_sha256": "b0b0883bbf4e8fa21aee379827f9f485fb7c0c21c6009e84f71b380cca276ab3",
+      "conforms": false,
+      "target_count_by_class": {
+        "https://example.org/bioitda/school-meal#DailyMenuRecord": 0,
+        "https://example.org/bioitda/school-meal#SchoolMenuAllergenDeclaration": 1
+      },
+      "target_count": 1,
+      "result_count": 2,
+      "constraint_components": [
+        "http://www.w3.org/ns/shacl#EqualsConstraintComponent"
+      ]
     }
   ]
 }

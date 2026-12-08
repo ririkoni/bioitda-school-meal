@@ -1,0 +1,17 @@
+Validation Report
+Conforms: False
+Results (2):
+Constraint Violation in EqualsConstraintComponent (http://www.w3.org/ns/shacl#EqualsConstraintComponent):
+	Severity: sh:Violation
+	Source Shape: [ sh:equals fato:concerns ; sh:message Literal("코드가 가리키는 과민원과 표시 선언의 직접 과민원은 같아야 합니다.", lang=ko) ; sh:name Literal("표시 코드 경로와 직접 과민원", lang=ko) ; sh:path ( sm:usesAllergenCode sm:denotesAllergen ) ]
+	Focus Node: sm:JincheonDeclaration20261102_02_05
+	Value Node: sm:SoybeanAllergen
+	Result Path: ( sm:usesAllergenCode sm:denotesAllergen )
+	Message: 코드가 가리키는 과민원과 표시 선언의 직접 과민원은 같아야 합니다.
+Constraint Violation in EqualsConstraintComponent (http://www.w3.org/ns/shacl#EqualsConstraintComponent):
+	Severity: sh:Violation
+	Source Shape: [ sh:equals fato:concerns ; sh:message Literal("코드가 가리키는 과민원과 표시 선언의 직접 과민원은 같아야 합니다.", lang=ko) ; sh:name Literal("표시 코드 경로와 직접 과민원", lang=ko) ; sh:path ( sm:usesAllergenCode sm:denotesAllergen ) ]
+	Focus Node: sm:JincheonDeclaration20261102_02_05
+	Value Node: sm:WheatAllergen
+	Result Path: ( sm:usesAllergenCode sm:denotesAllergen )
+	Message: 코드가 가리키는 과민원과 표시 선언의 직접 과민원은 같아야 합니다.

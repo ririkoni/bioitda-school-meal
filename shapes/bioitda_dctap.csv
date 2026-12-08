@@ -1,0 +1,2 @@
+"shapeID","shapeLabel","propertyID","propertyLabel","mandatory","repeatable","valueNodeType","valueDataType","note"
+"https://example.org/bioitda/school-meal#DailyMenuShape","일별 식단 날짜 검증","https://example.org/bioitda/school-meal#menuDate","식단 적용일","TRUE","FALSE","literal","http://www.w3.org/2001/XMLSchema#date","2026-12-08 기존 날짜 Shape에서 재구성. targetClass는 별도 매핑 설명 참조."

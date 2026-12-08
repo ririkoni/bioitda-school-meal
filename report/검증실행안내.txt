@@ -1,0 +1,6 @@
+로컬 재현 안내
+
+Python 환경에서 rdflib와 pyshacl을 설치한 뒤 제출 폴더 기준으로 다음을 실행한다.
+python report/reproduce_validation.py
+
+2026-12-08 검증 환경은 pySHACL 0.40.2이며 각 입력과 해시는 validation-results/summary.json에 있다. 재현 스크립트는 현재 결과를 출력하고 기존 증거 파일을 덮어쓰지 않는다. CQ의 파라미터는 CQ_실행조건.txt에 명시되어 있다. PED 점검 질의 KR-PED-check.rq는 추가 파라미터 없이 전체 KG에 실행하며 정상 결과는 0행이다. Wikidata 질의는 외부 네트워크에서 실행하므로 실행 시점의 외부 값이 바뀔 수 있다.

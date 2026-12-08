@@ -1,6 +1,18 @@
+# 실제 KG의 일별 식단 개체 1개를 복사하고 menuDate만 제거하였다. 다른 주어 트리플은 유지하였다. 실제 KG는 변경하지 않았다.
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sm: <https://example.org/bioitda/school-meal#> .
 
-# 정상 사례에서 menuDate만 제거한 의도적 위반 데이터이다.
-# 원본 본체 파일을 수정하지 않았다.
-sm:JincheonDailyMenu20261102
-    a sm:DailyMenuRecord .
+sm:JincheonDailyMenu20261102 a owl:NamedIndividual,
+        sm:DailyMenuRecord ;
+    rdfs:comment "원문 날짜 칸의 표제: 2– 11월 생일식단"@ko ;
+    sm:forSchool sm:DaeguJincheonSchool ;
+    sm:hasMenuItem sm:JincheonMenuItem20261102_01,
+        sm:JincheonMenuItem20261102_02,
+        sm:JincheonMenuItem20261102_03,
+        sm:JincheonMenuItem20261102_04,
+        sm:JincheonMenuItem20261102_05,
+        sm:JincheonMenuItem20261102_06,
+        sm:JincheonMenuItem20261102_07 ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 .
+

@@ -1,0 +1,14 @@
+바이오잇다 팀 최종 산출물 및 평가리포트
+
+수업에서 팀 Drive 폴더 링크를 제출하도록 안내하였다. iCampus의 제출 유형은 웹사이트 URL이다.
+
+URL 입력란에 넣을 팀 Drive 제출 폴더:
+https://drive.google.com/drive/folders/1-4neKMJ1orhsXA9rbjP03b0_WmVubqs2
+
+댓글이나 설명란에 함께 기재할 GitHub Pages:
+https://ririkoni.github.io/bioitda-school-meal/
+
+저장소:
+https://github.com/ririkoni/bioitda-school-meal
+
+제출자는 iCampus에서 최종 제출 버튼을 누른 후 제출 완료 기록을 확인한다. 이 안내문은 iCampus 제출 완료를 의미하지 않는다.

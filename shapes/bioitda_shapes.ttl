@@ -17,3 +17,18 @@ sm:DailyMenuShape
         sh:datatype xsd:date ;
         sh:message "일별 식단 기록에는 xsd:date 형식의 날짜 리터럴이 정확히 하나 있어야 합니다."@ko
     ] .
+
+@prefix fato: <http://www.w3id.org/FATO/> .
+
+# PED: 두 경로가 같은 과민원 집합을 반환해야 한다.
+# 표시 선언에서 코드 항목을 거쳐 도달한 과민원 = fato:concerns의 직접 과민원.
+sm:DeclarationAllergenConsistencyShape
+    a sh:NodeShape ;
+    rdfs:label "표시 코드와 직접 과민원 일치 검증"@ko ;
+    sh:targetClass sm:SchoolMenuAllergenDeclaration ;
+    sh:property [
+        sh:path ( sm:usesAllergenCode sm:denotesAllergen ) ;
+        sh:equals fato:concerns ;
+        sh:name "표시 코드 경로와 직접 과민원"@ko ;
+        sh:message "코드가 가리키는 과민원과 표시 선언의 직접 과민원은 같아야 합니다."@ko
+    ] .

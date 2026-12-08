@@ -1,0 +1,17 @@
+# 실제 KG의 표시 선언 1개와 연결된 코드 항목 1개를 복사하였다. 두 경로 모두 SoybeanAllergen에 도달한다.
+@prefix fato: <http://www.w3id.org/FATO/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix sm: <https://example.org/bioitda/school-meal#> .
+
+sm:JincheonDeclaration20261102_02_05 a owl:NamedIndividual,
+        sm:SchoolMenuAllergenDeclaration ;
+    fato:concerns sm:SoybeanAllergen ;
+    sm:hasSourceDocument sm:JincheonMenuDocument202611 ;
+    sm:usesAllergenCode sm:JincheonAllergenCode05 .
+
+sm:JincheonAllergenCode05 a owl:NamedIndividual,
+        sm:AllergenCodeEntry ;
+    sm:codeValue "5" ;
+    sm:denotesAllergen sm:SoybeanAllergen ;
+    sm:inCodeScheme sm:JincheonAllergenCodeScheme202611 .
+
