@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-08",
+  "input_sha256": "116e521bf50959b06a7f8337a3e1e503f39ad9e31cc71598ad251b1a7f4b958b",
+  "input_triples": 926,
+  "submitted_kg_triples": 922,
+  "extra_triples": "Four owl:AnnotationProperty declarations for dcterms:license, source, creator, rights; no removed triples",
+  "source": "Two user-provided screenshots of direct-input OOPS web run",
+  "results": {
+    "P04": 1,
+    "P11": 1,
+    "P13": 9,
+    "P41": "still detected; cause unconfirmed",
+    "P08": "not present in supplied result list"
+  }
+}

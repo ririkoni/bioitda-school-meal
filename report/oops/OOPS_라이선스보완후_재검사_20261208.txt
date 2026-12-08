@@ -1,0 +1,18 @@
+2026년 12월 8일 라이선스 보완 후 OOPS! 웹 재검사
+
+팀원이 RDF/XML 전체 내용을 OOPS! 직접 입력란에 붙여넣어 검사하고 결과 화면 2장을 제공하였다.
+입력 파일: bioitda_oops_recheck.owl (926개 트리플).
+제출 KG: ontology/bioitda_ext.ttl (922개 트리플).
+두 파일을 그래프로 비교한 결과 기존 트리플의 누락은 없고, RDF/XML에는 dcterms:license, source, creator, rights의 owl:AnnotationProperty 선언 4개만 추가되어 있다. 메뉴·학교·과민원 사례 데이터는 변경되지 않았다. 검사 입력과 제출 KG의 직렬화 차이 및 선언 추가를 구분한다.
+
+확인 결과
+P04: 1건 (gs1:Organization), Minor.
+P11: 1건 (sm:hasSourceDocument), Important.
+P13: 9건, Minor.
+P41: 계속 검출됨, Important, 온톨로지 수준.
+P08: 제공된 결과 목록에 나타나지 않는다.
+
+본체의 owl:Ontology 개체 https://example.org/bioitda/school-meal 에 dcterms:license <https://creativecommons.org/licenses/by/4.0/> 및 적용 범위가 실제 존재한다. 그러나 보완 후에도 P41이 계속 검출되었다. 따라서 해결 완료나 오탐 확정으로 처리하지 않는다. 선언의 존재와 도구 검출 결과를 구분하며, 검출 원인은 추가 확인이 필요하다. 라이선스는 팀이 허락할 권한을 가진 자체 기여분에만 적용한다.
+
+P04, P11, P13의 기존 설계 판단과 유지 근거는 그대로 보존한다. 과거 검토 파일은 당시의 실행 기록이며 현재 상태는 이 기록과 최신 PDF를 따른다.
+증거: report/screenshots/oops-recheck-20261208-P04-P11.png 및 oops-recheck-20261208-P13-P41.png.

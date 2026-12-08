@@ -58,7 +58,7 @@ https://jincheon.dge.es.kr/jincheone/na/ntt/selectNttInfo.do?mi=10089635&nttSn=4
 
 기반 어휘는 FATO의 AllergenDeclaration, Allergen, concerns 및 GS1 Organization을 재사용했습니다. 전체 기반 온톨로지와 학교 원문 PDF, 강의 슬라이드와 녹음은 이 공개 패키지에 포함하지 않았습니다.
 
-팀이 허락할 권한을 가진 자체 기여분은 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)로 제공합니다. 제3자 어휘·학교 원문·외부 CQ·화면 속 제3자 자료는 각자의 권리와 원래 조건을 따릅니다. [LICENSE](LICENSE)와 [상세 이용 조건 및 출처](report/LICENSING.txt)를 확인하십시오. 단순 사실 자체에 새 독점 권리를 주장하지 않습니다. 12월 6일 KG에 라이선스 및 범위 메타데이터를 보완했습니다. 이전 OOPS의 P41 화면은 보존하며 보완 후 웹 재검사는 아직 수행하지 않았습니다.
+팀이 허락할 권한을 가진 자체 기여분은 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)로 제공합니다. 제3자 어휘·학교 원문·외부 CQ·화면 속 제3자 자료는 각자의 권리와 원래 조건을 따릅니다. [LICENSE](LICENSE)와 [상세 이용 조건 및 출처](report/LICENSING.txt)를 확인하십시오. 단순 사실 자체에 새 독점 권리를 주장하지 않습니다. 12월 6일 KG에 라이선스 및 범위 메타데이터를 보완했습니다. 12월 8일 라이선스 보완 후 RDF/XML로 웹 재검사했으나 P41은 계속 검출되었습니다. 선언의 존재와 도구 결과를 구분하며 원인은 추가 확인이 필요합니다. [최신 복검 기록](report/oops/OOPS_라이선스보완후_재검사_20261208.txt)과 결과 화면 두 장을 보관했습니다.
 
 ## 공개 설정
 
@@ -71,3 +71,5 @@ Pages 주소: https://ririkoni.github.io/bioitda-school-meal/
 **이 주소는 영구적이지 않다.**
 
 2026-12-06 갱신: 사용자 동의로 자체 기여분의 CC BY 4.0를 명시하고 메타데이터 5개 트리플을 추가했습니다. KG 사실과 클래스 계층은 변경하지 않았습니다. AI가 변경 범위와 날짜 SHACL을 로컬에서 확인했습니다.
+
+2026-12-08 갱신: 라이선스 보완 후 OOPS 웹 재검사와 화면 2장을 반영했습니다. 입력 RDF/XML은 주석 속성 선언 4개를 추가한 926개 트리플이며 제출 Turtle KG는 922개 트리플입니다. P04 1건, P11 1건, P13 9건, P41 계속 검출로 기록하며 해결 완료나 오탐 확정으로 표시하지 않습니다.
