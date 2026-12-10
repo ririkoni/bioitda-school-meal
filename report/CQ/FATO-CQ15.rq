@@ -1,0 +1,14 @@
+PREFIX fato: <http://www.w3id.org/FATO/>
+PREFIX gs1: <https://gs1.org/voc/>
+PREFIX ex: <http://example.org/>
+
+SELECT ?product ?safety ?plan
+WHERE {
+    VALUES ?product { ex:cq15_product_C }
+
+    ?product a gs1:Product .
+    ?safety a fato:FoodSafety ;
+            fato:isDocumentedFor ?product ;
+            fato:HACCPplan ?plan .
+}
+ORDER BY ?safety ?plan

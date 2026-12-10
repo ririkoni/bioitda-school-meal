@@ -1,0 +1,17 @@
+PREFIX fato: <http://www.w3id.org/FATO/>
+PREFIX ex: <http://example.org/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?makerName ?productName ?testType ?frequencyName
+WHERE {
+    VALUES ?product { ex:cq6_product }
+    ?product rdfs:label ?productName ;
+             fato:isManufacturedBy ?maker ;
+             fato:hasDeclaration ?declaration .
+    ?maker rdfs:label ?makerName .
+    ?declaration fato:testedThrough ?test .
+    ?test fato:hasTestType ?testType ;
+          fato:hasTestFrequency ?frequency .
+    ?frequency rdfs:label ?frequencyName .
+}
+ORDER BY ?testType

@@ -1,0 +1,50 @@
+2026-12-10 AI 로컬 재실행. 기존 노트북의 합성 데이터와 질의를 분리 그래프에서 실행하였다. 새 인간 실행 또는 실제 제품 관찰로 표시하지 않는다.
+
+합성 트리플 추가 후 — 트리플 9506개
+OK  http://www.w3.org/2000/01/rdf-schema#label
+OK  http://www.w3id.org/FATO/hasIngredient
+OK  http://www.w3id.org/FATO/hasState
+OK  http://www.w3id.org/FATO/Ingredient
+OK  http://www.w3id.org/FATO/State
+OK  https://gs1.org/voc/Product
+
+경고가 있으면: 다른 모듈에 있는 어휘인지(1단계에서 모듈 추가 로드) 아니면 AI가 지어낸 것인지 구별하세요.
+속성 확인: http://www.w3id.org/FATO/isManufacturedBy
+속성 확인: http://www.w3id.org/FATO/hasDeclaration
+속성 확인: http://www.w3id.org/FATO/testedThrough
+속성 확인: http://www.w3id.org/FATO/hasTestFrequency
+속성 확인: http://www.w3id.org/FATO/hasTestType
+CQ6 합성 데이터 추가 완료
+CQ15 합성 데이터 추가 완료
+실제 제품 정보가 아닌 검증용 합성 데이터입니다.
+CQ12 합성 데이터 추가 완료
+실제 제품이나 표시의 타당성을 나타내지 않는 검증용 데이터입니다.
+CQ17 합성 데이터 추가 완료
+검증에서는 함량 단위를 g으로 가정합니다.
+실제 제품의 영양정보가 아닌 검증용 데이터입니다.
+CQ1 실행 결과
+결과: 2건
+제품: 검증용 제품 A
+원재료: 검증용 원재료 1
+상태: 액체
+---
+제품: 검증용 제품 A
+원재료: 검증용 원재료 2
+상태: 고체
+---
+CQ6 실행 결과: 2건
+제조업체: 검증용 제조업체 | 제품: 검증용 제품 B
+검사 유형: 합성 검사 유형 1 | 빈도: 매일
+제조업체: 검증용 제조업체 | 제품: 검증용 제품 B
+검사 유형: 합성 검사 유형 2 | 빈도: 매주
+결과 1건
+('http://example.org/cq15_product_C', 'http://example.org/cq15_safety_C', '제품 C의 검증용 HACCP 계획')
+예상 결과: 제품 C의 계획 1건이며, 제품 D의 계획은 제외되어야 합니다.
+결과 1건
+('http://example.org/cq12_product_E', 'http://example.org/cq12_dairy_free_claim', '유제품 무첨가 표시')
+예상 결과: 제품 E의 유제품 무첨가 표시 1건
+결과 2건
+('http://example.org/cq17_product_G', '단백질', '10')
+('http://example.org/cq17_product_G', '지방', '5')
+예상 결과: 단백질 10, 지방 5 — 총 2건
+함량 단위 g은 이번 합성 데이터의 검증 조건입니다.

@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-10",
+  "method": "Separate replay of preserved synthetic data and SPARQL cells; no OWL inference; not school menu data",
+  "basis": "FATO-merged.owl vocabulary plus notebook synthetic records",
+  "cases": [
+    {
+      "cq": 1,
+      "count": 2,
+      "rows": [
+        [
+          "검증용 제품 A",
+          "검증용 원재료 1",
+          "액체"
+        ],
+        [
+          "검증용 제품 A",
+          "검증용 원재료 2",
+          "고체"
+        ]
+      ]
+    },
+    {
+      "cq": 6,
+      "count": 2,
+      "rows": [
+        [
+          "검증용 제조업체",
+          "검증용 제품 B",
+          "합성 검사 유형 1",
+          "매일"
+        ],
+        [
+          "검증용 제조업체",
+          "검증용 제품 B",
+          "합성 검사 유형 2",
+          "매주"
+        ]
+      ]
+    },
+    {
+      "cq": 15,
+      "count": 1,
+      "rows": [
+        [
+          "http://example.org/cq15_product_C",
+          "http://example.org/cq15_safety_C",
+          "제품 C의 검증용 HACCP 계획"
+        ]
+      ]
+    },
+    {
+      "cq": 12,
+      "count": 1,
+      "rows": [
+        [
+          "http://example.org/cq12_product_E",
+          "http://example.org/cq12_dairy_free_claim",
+          "유제품 무첨가 표시"
+        ]
+      ]
+    },
+    {
+      "cq": 17,
+      "count": 2,
+      "rows": [
+        [
+          "http://example.org/cq17_product_G",
+          "단백질",
+          "10"
+        ],
+        [
+          "http://example.org/cq17_product_G",
+          "지방",
+          "5"
+        ]
+      ]
+    }
+  ]
+}

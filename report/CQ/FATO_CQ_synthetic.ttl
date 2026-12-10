@@ -1,0 +1,90 @@
+@prefix ns1: <http://www.w3id.org/FATO/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/cq12_product_E> a <https://gs1.org/voc/Product> ;
+    ns1:includesClaim <http://example.org/cq12_dairy_free_claim> .
+
+<http://example.org/cq12_product_F> a <https://gs1.org/voc/Product> ;
+    ns1:includesClaim <http://example.org/cq12_gluten_free_claim> .
+
+<http://example.org/cq15_safety_C> a ns1:FoodSafety ;
+    ns1:HACCPplan "제품 C의 검증용 HACCP 계획"^^xsd:string ;
+    ns1:isDocumentedFor <http://example.org/cq15_product_C> .
+
+<http://example.org/cq15_safety_D> a ns1:FoodSafety ;
+    ns1:HACCPplan "제품 D의 검증용 HACCP 계획"^^xsd:string ;
+    ns1:isDocumentedFor <http://example.org/cq15_product_D> .
+
+<http://example.org/cq17_nutrition_G> a ns1:NutritionInformation ;
+    ns1:includes <http://example.org/cq17_fat_G>,
+        <http://example.org/cq17_protein_G> ;
+    ns1:isReportedFor <http://example.org/cq17_product_G> .
+
+<http://example.org/cq6_product> a <https://gs1.org/voc/Product> ;
+    rdfs:label "검증용 제품 B"@ko ;
+    ns1:hasDeclaration <http://example.org/cq6_declaration> ;
+    ns1:isManufacturedBy <http://example.org/cq6_maker> .
+
+<http://example.org/sample_product> a <https://gs1.org/voc/Product> ;
+    rdfs:label "검증용 제품 A"@ko ;
+    ns1:hasIngredient <http://example.org/ingredient_1>,
+        <http://example.org/ingredient_2> .
+
+<http://example.org/cq12_dairy_free_claim> a ns1:SpecialLabelClaim ;
+    rdfs:label "유제품 무첨가 표시"@ko .
+
+<http://example.org/cq12_gluten_free_claim> a ns1:SpecialLabelClaim ;
+    rdfs:label "글루텐 무첨가 표시"@ko .
+
+<http://example.org/cq15_product_C> a <https://gs1.org/voc/Product> .
+
+<http://example.org/cq15_product_D> a <https://gs1.org/voc/Product> .
+
+<http://example.org/cq17_fat_G> a ns1:Nutrient ;
+    ns1:avgQuantityPer100g 5 ;
+    ns1:hasNameNutrient "지방"^^xsd:string .
+
+<http://example.org/cq17_product_G> a <https://gs1.org/voc/Product> .
+
+<http://example.org/cq17_protein_G> a ns1:Nutrient ;
+    ns1:avgQuantityPer100g 10 ;
+    ns1:hasNameNutrient "단백질"^^xsd:string .
+
+<http://example.org/cq6_daily> a ns1:Frequency ;
+    rdfs:label "매일"@ko .
+
+<http://example.org/cq6_declaration> a ns1:AllergenDeclaration ;
+    ns1:testedThrough <http://example.org/cq6_test1>,
+        <http://example.org/cq6_test2> .
+
+<http://example.org/cq6_maker> a <https://gs1.org/voc/Organization> ;
+    rdfs:label "검증용 제조업체"@ko .
+
+<http://example.org/cq6_test1> a ns1:AllergenTest,
+        ns1:Test ;
+    ns1:hasTestFrequency <http://example.org/cq6_daily> ;
+    ns1:hasTestType "합성 검사 유형 1" .
+
+<http://example.org/cq6_test2> a ns1:AllergenTest,
+        ns1:Test ;
+    ns1:hasTestFrequency <http://example.org/cq6_weekly> ;
+    ns1:hasTestType "합성 검사 유형 2" .
+
+<http://example.org/cq6_weekly> a ns1:Frequency ;
+    rdfs:label "매주"@ko .
+
+<http://example.org/ingredient_1> a ns1:Ingredient ;
+    rdfs:label "검증용 원재료 1"@ko ;
+    ns1:hasState <http://example.org/liquid_state> .
+
+<http://example.org/ingredient_2> a ns1:Ingredient ;
+    rdfs:label "검증용 원재료 2"@ko ;
+    ns1:hasState <http://example.org/solid_state> .
+
+<http://example.org/liquid_state> a ns1:State ;
+    rdfs:label "액체"@ko .
+
+<http://example.org/solid_state> a ns1:State ;
+    rdfs:label "고체"@ko .
+

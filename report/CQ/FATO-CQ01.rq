@@ -1,0 +1,17 @@
+PREFIX fato: <http://www.w3id.org/FATO/>
+PREFIX ex:   <http://example.org/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?productName ?ingredientName ?stateName
+WHERE {
+    VALUES ?product { ex:sample_product }
+
+    ?product rdfs:label ?productName ;
+             fato:hasIngredient ?ingredient .
+
+    ?ingredient rdfs:label ?ingredientName ;
+                fato:hasState ?state .
+
+    ?state rdfs:label ?stateName .
+}
+ORDER BY ?ingredientName

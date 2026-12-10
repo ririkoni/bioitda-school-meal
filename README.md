@@ -90,3 +90,13 @@ https://drive.google.com/drive/folders/1-4neKMJ1orhsXA9rbjP03b0_WmVubqs2
 https://ririkoni.github.io/bioitda-school-meal/
 
 [iCampus 제출 안내](report/iCampus_제출안내.txt)를 함께 제공합니다. 저장소와 Drive 업로드가 iCampus 제출 완료를 뜻하지는 않습니다.
+
+
+## 12월 10일 원CQ·설계·발표 보완
+
+- `report/CQ/원CQ_분석과_확장설계_최종.pdf`와 HTML: 최종 원CQ1·6·15·12·17의 판정, 재현 근거, 한국 신규CQ와 자료 근거, 클래스·관계 설계 선택 및 수업 개념 연결. CQ6과 CQ17은 전체 원문 의미에 대해 부분으로 제한합니다. 초기 CQ16 후보와 최종 CQ12의 차이를 명시합니다.
+- `report/CQ/FATO_CQ_synthetic.ttl`과 원CQ별 `.rq`: 기존 노트북의 합성 사례를 분리하여 재현합니다. 학교 KG의 복제본이 아닙니다. 12월10일 AI 재실행 결과를 JSON/TXT로 보존합니다.
+- `docs/cq-demo.html`: 공식 제출 KG를 읽어 CQ1·3·5를 실제 실행하는 발표용 브라우저 페이지. 오프라인에서는 이 HTML을 열고 같은 제출 TTL을 선택합니다. 결과를 고정한 화면이 아닙니다.
+- `report/발표/`: 두 번째 발표자 중한 원고·조작, 초보자 리허설 안내, 최종 KG용 Colab 노트북. 기존 원노트북을 대체하지 않습니다.
+- 브라우저 엔진은 Comunica 공식 배포본을 보존하였고 원 라이선스·출처·해시는 `docs/vendor/comunica-LICENSE.txt`에 있습니다. 엔진에는 팀 CC BY 4.0를 적용하지 않습니다. 이 보완의 코드·문서 작성과 재실행에도 AI를 활용했습니다.
+- 기존 평가리포트의 12월8일 기록과 922트리플 KG는 그대로 유지합니다. 발표 페이지 추가는 새 조회 방식이며 새로운 음식 안전 판정이나 전체 OWL 추론 검증이 아닙니다.
