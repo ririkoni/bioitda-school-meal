@@ -82,7 +82,7 @@ https://ueaeprints.uea.ac.uk/id/eprint/103001/1/baryannis-et-al-2026-fato-the-fo
 
 로컬 근거: FATO-merged.owl(기반 어휘), 보존 FATO_CQ_reproduction.ipynb(합성 데이터·질의·출력), ontology/bioitda_ext.ttl(최종 한국 KG), report/CQ_실행조건.txt, report/KR-CQ1.rq~KR-CQ5.rq.
 
-수업 근거: SW_Project_Guide(2026-10 개정) 2~3쪽의 원CQ·새CQ·설계노트·실제 시연 기준, Week05 8~9쪽의 인스턴스와 경로 등식, Week06 5·8쪽의 TBox/ABox와 Turtle, Week14 SHACL PED 2~5쪽, W14 최종제출안내 및 W14-2 수업 안내.
+수업 근거: SW_Project_Guide(2026-10 개정) 2~3쪽의 원CQ·새CQ·설계노트·실제 시연 기준, Week05 8~9쪽의 인스턴스와 경로 등식, Week06 5·8쪽의 TBox/ABox와 Turtle, Week14 SHACL PED 2~5쪽, W14 최종제출안내.
 
 브라우저 시연 엔진: Comunica 공식 브라우저 배포본. https://comunica.dev/docs/query/getting_started/query_browser_app/ 및 /docs/query/advanced/source_types/ . 엔진 원본 라이선스와 해시는 docs/vendor/comunica-LICENSE.txt에 보관하였다. 팀 자체 기여분의 CC BY 4.0를 엔진에 덮어씌우지 않는다.
 

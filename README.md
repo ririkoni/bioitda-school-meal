@@ -59,7 +59,7 @@ report의 한국어 PDF는 OntoClean 표와 판단 수정, OOPS 수용과 반박
 원문은 대구진천초등학교 2026년 11월 공개 식단표입니다. 게시글 주소:
 https://jincheon.dge.es.kr/jincheone/na/ntt/selectNttInfo.do?mi=10089635&nttSn=41333796
 
-기반 어휘는 FATO의 AllergenDeclaration, Allergen, concerns 및 GS1 Organization을 재사용했습니다. 전체 기반 온톨로지와 학교 원문 PDF, 강의 슬라이드와 녹음은 이 공개 패키지에 포함하지 않았습니다.
+기반 어휘는 FATO의 AllergenDeclaration, Allergen, concerns 및 GS1 Organization을 재사용했습니다. 학교 원문과 기반 어휘의 출처는 위 주소와 아래 이용 조건에서 확인할 수 있습니다.
 
 팀이 허락할 권한을 가진 자체 기여분은 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)로 제공합니다. 제3자 어휘·학교 원문·외부 CQ·화면 속 제3자 자료는 각자의 권리와 원래 조건을 따릅니다. [LICENSE](LICENSE)와 [상세 이용 조건 및 출처](report/LICENSING.txt)를 확인하십시오. 단순 사실 자체에 새 독점 권리를 주장하지 않습니다. 12월 6일 KG에 라이선스 및 범위 메타데이터를 보완했습니다. 12월 8일 라이선스 보완 후 RDF/XML로 웹 재검사했으나 P41은 계속 검출되었습니다. 선언의 존재와 도구 결과를 구분하며 원인은 추가 확인이 필요합니다. [최신 복검 기록](report/oops/OOPS_라이선스보완후_재검사_20261208.txt)과 결과 화면 두 장을 보관했습니다.
 
@@ -79,11 +79,11 @@ Pages 주소: https://ririkoni.github.io/bioitda-school-meal/
 
 ## 12월 8일 최종 보완과 제출 링크
 
-수업 W14-2의 36:00-37:57 안내에 따라 스키마와 인스턴스를 하나의 ontology/bioitda_ext.ttl로 유지합니다. data/에 복사하지 않습니다. 39:01-40:11 안내에 따라 로컬 질의와 Wikidata 질의 원문을 각각 제출하며 단일 SERVICE 실행으로 주장하지 않습니다. [수업 안내 반영](report/수업안내_반영사항.txt)을 참고하십시오.
+스키마와 인스턴스는 하나의 ontology/bioitda_ext.ttl에 담았습니다. 로컬 질의와 Wikidata 라벨 질의는 각각의 원문과 함께 제공합니다.
 
 현재 SHACL은 날짜와 PED의 2개 Shape입니다. 최신 pySHACL 실행에서 전체 KG는 일별 기록 5개와 표시 선언 83개, 총 88개 대상에서 위반 0건입니다. 날짜 반례는 대상 1개에서 위반 1건, PED 반례는 대상 1개에서 Equals 위반 2건입니다. PED 반례 1사례의 양쪽 차집합을 각각 보고한 결과이며 잘못된 기록이 2개라는 의미는 아닙니다. [최신 검증 요약](report/validation-results/summary.json), [PED 조회](report/KR-PED-check.rq), [DCTAP](shapes/bioitda_dctap.csv)를 제공합니다. 이전 날짜 실습 캡처와 새 로컬 검증 결과를 구분했습니다.
 
-42:33 수업 안내에 따른 iCampus URL 제출 우선 링크는 팀 Drive 폴더입니다:
+iCampus 웹사이트 URL 입력란에 사용할 팀 Drive 폴더:
 https://drive.google.com/drive/folders/1-4neKMJ1orhsXA9rbjP03b0_WmVubqs2
 
 공개 Pages 링크:
@@ -96,7 +96,7 @@ https://ririkoni.github.io/bioitda-school-meal/
 
 - `report/CQ/원CQ_분석과_확장설계_최종.pdf`와 HTML: 최종 원CQ1·6·15·12·17의 판정, 재현 근거, 한국 신규CQ와 자료 근거, 클래스·관계 설계 선택 및 수업 개념 연결. CQ6과 CQ17은 전체 원문 의미에 대해 부분으로 제한합니다. 초기 CQ16 후보와 최종 CQ12의 차이를 명시합니다.
 - `report/CQ/FATO_CQ_synthetic.ttl`과 원CQ별 `.rq`: 기존 노트북의 합성 사례를 분리하여 재현합니다. 학교 KG의 복제본이 아닙니다. 12월10일 AI 재실행 결과를 JSON/TXT로 보존합니다.
-- `docs/cq-demo.html`: 공식 제출 KG를 읽어 CQ1·3·5를 실제 실행하는 발표용 브라우저 페이지. 오프라인에서는 이 HTML을 열고 같은 제출 TTL을 선택합니다. 결과를 고정한 화면이 아닙니다.
+- `docs/cq-demo.html`: 공식 제출 KG를 읽어 CQ1부터 CQ5까지 실제 실행하는 발표용 브라우저 페이지. 오프라인에서는 이 HTML을 열고 같은 제출 TTL을 선택합니다. 결과를 고정한 화면이 아닙니다.
 - `report/발표/`: 두 번째 발표자 중한 원고·조작, 초보자 리허설 안내, 최종 KG용 Colab 노트북. 기존 원노트북을 대체하지 않습니다.
 - 브라우저 엔진은 Comunica 공식 배포본을 보존하였고 원 라이선스·출처·해시는 `docs/vendor/comunica-LICENSE.txt`에 있습니다. 엔진에는 팀 CC BY 4.0를 적용하지 않습니다. 이 보완의 코드·문서 작성과 재실행에도 AI를 활용했습니다.
 - 기존 평가리포트의 12월8일 기록과 922트리플 KG는 그대로 유지합니다. 발표 페이지 추가는 새 조회 방식이며 새로운 음식 안전 판정이나 전체 OWL 추론 검증이 아닙니다.

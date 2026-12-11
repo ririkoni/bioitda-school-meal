@@ -1,6 +1,6 @@
 바이오잇다 팀 최종 산출물 및 평가리포트
 
-수업에서 팀 Drive 폴더 링크를 제출하도록 안내하였다. iCampus의 제출 유형은 웹사이트 URL이다.
+iCampus 과제의 제출 유형은 웹사이트 URL이다.
 
 URL 입력란에 넣을 팀 Drive 제출 폴더:
 https://drive.google.com/drive/folders/1-4neKMJ1orhsXA9rbjP03b0_WmVubqs2

@@ -1,6 +1,6 @@
 최종 제출 요건 대조표 (2026-12-08)
 
-본 제출은 W14-2 수업 안내와 최종 서면 안내를 함께 반영했다.
+최종 제출 서면 안내와 제출 파일을 대조하였다.
 [포함] ontology/bioitda_ext.ttl: 스키마와 사례 개체 합본, 922개 트리플.
 [합본 방식] data/는 별도 인스턴스 파일이 있는 경우에만 필요하다. 합본을 다시 복제하지 않는다.
 [포함] shapes/bioitda_shapes.ttl: 날짜 및 PED Shape 2개.
@@ -9,11 +9,11 @@
 [포함] OntoClean 표와 판단 수정 및 위반 검토.
 [포함] OOPS 수용·수정 및 유지 근거, 12월 8일 실제 복검 화면. P41 지속 검출과 원인 미확정은 공개했다.
 [포함] Shape-CQ 연결 표, 정상·위반 화면 및 최신 로컬 검증 보고서. 전체 대상 수는 날짜 5개와 표시 선언 83개, 총 88개이며 위반 0건이다. 과거 캡처를 새 실행으로 표시하지 않았다.
-[포함] 로컬 질의, Wikidata 질의, 실제 비교 화면과 같음·다름·한쪽 부재 해석. 수업 안내에 따른 분리 조회·결합 방식이며 단일 SERVICE 실행이 아니다.
+[포함] 로컬 질의, Wikidata 질의, 실제 비교 화면과 같음·다름·한쪽 부재 해석. 로컬 그래프와 Wikidata에서 각각 조회하고 결과를 결합했다.
 [포함] README의 인스턴스 위치, 팀 역할, AI 코드 활용 기록 및 주소의 비영구성 안내.
 [검증] 전체 Turtle 파싱, 질의 구문, DCTAP-날짜 Shape 매핑, 두 Shape 및 독립 PED 점검 재실행.
 [발행] Pages와 팀 Drive에 같은 공식 제출 파일을 제공한다. 외부 보관한 실습 원본, 복검 입력 사본과 시스템 파일은 공식 목록에서 제외한다.
-[제출자 확인] iCampus의 웹사이트 URL 입력란에는 수업에서 요청한 팀 Drive 링크를 우선 입력한다. Pages 링크도 제공한다. iCampus 최종 제출 버튼과 완료 기록 확인은 별도 단계다.
+[제출자 확인] iCampus 웹사이트 URL 입력란에 사용할 팀 Drive 링크를 아래에 제시한다. Pages 링크도 제공한다. iCampus 최종 제출 버튼과 완료 기록 확인은 별도 단계다.
 
 팀 Drive: https://drive.google.com/drive/folders/1-4neKMJ1orhsXA9rbjP03b0_WmVubqs2
 Pages: https://ririkoni.github.io/bioitda-school-meal/
