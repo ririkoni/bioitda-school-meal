@@ -89,8 +89,6 @@ https://drive.google.com/drive/folders/1-4neKMJ1orhsXA9rbjP03b0_WmVubqs2
 공개 Pages 링크:
 https://ririkoni.github.io/bioitda-school-meal/
 
-[iCampus 제출 안내](report/iCampus_제출안내.txt)를 함께 제공합니다. 저장소와 Drive 업로드가 iCampus 제출 완료를 뜻하지는 않습니다.
-
 
 ## 12월 10일 원CQ·설계·발표 보완
 
